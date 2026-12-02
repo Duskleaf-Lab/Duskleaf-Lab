@@ -34,11 +34,12 @@ releasing them.
       <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Duskleaf-Lab/neetcode-gpt">🧠 neetcode-gpt</a></h4>
-      A GPT built from scratch, assembled from my own solutions to the
-      NeetCode ML course: from gradient descent all the way to a working
-      transformer.<br><br>
+      <h4><a href="https://github.com/Duskleaf-Lab/neetcode-gpt">🧠 neetcode-gpt</a> <sup>WIP</sup></h4>
+      A GPT I'm building from scratch while working through the NeetCode ML
+      course, one exercise at a time, from gradient descent up toward a
+      working transformer. Still learning, still in progress.<br><br>
       <img src="https://img.shields.io/badge/PyTorch-from%20scratch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch from scratch">
+      <img src="https://img.shields.io/badge/status-in%20progress-c2b184" alt="Status: in progress">
     </td>
   </tr>
 </table>
